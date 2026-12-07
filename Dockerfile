@@ -11,4 +11,4 @@ RUN pip install --no-cache-dir -e .
 
 EXPOSE 8080
 
-CMD ["python", "-m", "g4f.cli", "gui", "--host", "0.0.0.0", "--port", "8080"]
+CMD ["sh", "-c", "python -m g4f.cli gui --host 0.0.0.0 --port ${PORT:-10000}"]
